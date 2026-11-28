@@ -105,7 +105,7 @@ flowchart TD
 
 ### Option 1: Standalone Executable (Recommended)
 
-1. Navigate to the repository files (or [Releases](https://www.google.com/search?q=https://github.com/Bivash67/NEXUS-7/releases)) and download **`NEXUS-7.exe`** along with the required **`LibreHardwareMonitor`** dependency package.
+1. Navigate to the repository files (or [Releases](https://github.com/Bivash67/NEXUS-7/releases)) and download **`NEXUS-7.exe`** along with the required **`LibreHardwareMonitor`** dependency package.
 2. Extract the archive so that the hardware sensor libraries reside in the same directory as `NEXUS-7.exe`.
 3. Right-click **`NEXUS-7.exe`** and select **Run as administrator** *(Administrator privileges are required for Windows Update COM sessions, DISM/SFC probes, and disk diagnostics)*.
 4. Wait for the initial discovery probes to complete (`Core Engine Online`), review your active toggles, and click **Launch Maintenance**.
