@@ -1,9 +1,9 @@
 <div align="center">
 
-  # NEXUX-7
+  # NEXUS-7
   ### Autonomous Windows Telemetry, Hardware Diagnostics & System Maintenance Engine
 
-  [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Bivash67/NEXUX-7)
+  [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Bivash67/NEXUS-7)
   [![Architecture](https://img.shields.io/badge/Architecture-x64%20%7C%20Elevated-blueviolet?style=for-the-badge)](#)
   [![Telemetry](https://img.shields.io/badge/Telemetry-LibreHardwareMonitor-00C853?style=for-the-badge)](#)
   [![Package Manager](https://img.shields.io/badge/Automation-WUA%20%2B%20WinGet-00B0FF?style=for-the-badge)](#)
@@ -18,16 +18,16 @@
 
 ## 📖 Overview
 
-**NEXUX-7** is an all-in-one Windows system maintenance and real-time hardware telemetry suite. Unlike traditional "one-click cleaner" tools that blindly run heavy system commands regardless of system state, NEXUX-7 operates as an **autonomous multi-sensor agent**. 
+**NEXUS-7** is an all-in-one Windows system maintenance and real-time hardware telemetry suite. Unlike traditional "one-click cleaner" tools that blindly run heavy system commands regardless of system state, NEXUS-7 operates as an **autonomous multi-sensor agent**. 
 
-Before executing repairs, network downloads, or disk operations, NEXUX-7 runs parallel discovery probes across the Windows Update Agent (WUA) COM catalog, WinGet repositories, storage controllers, and hardware sensors—bypassing unnecessary workloads and logging every command and decision to a persistent audit trail.
+Before executing repairs, network downloads, or disk operations, NEXUS-7 runs parallel discovery probes across the Windows Update Agent (WUA) COM catalog, WinGet repositories, storage controllers, and hardware sensors—bypassing unnecessary workloads and logging every command and decision to a persistent audit trail.
 
 ---
 
 ## ✨ Key Features
 
 ### 1. Real-Time Multi-Sensor Hardware Telemetry (`System Monitor`)
-Powered by **LibreHardwareMonitor**, NEXUX-7 provides live polling and historical graphing across core system components:
+Powered by **LibreHardwareMonitor**, NEXUS-7 provides live polling and historical graphing across core system components:
 - **Processor (CPU):** Real-time utilization percentage, clock frequency (GHz), package temperature (°C), and live load sparklines.
 - **Memory (RAM):** Active vs. available capacity breakdown, bus frequency (MHz), and DIMM thermal status.
 - **Dual-GPU Telemetry:** Simultaneous monitoring for both **Dedicated GPUs** (VRAM allocation, core clock, die temperature, PWM fan speed) and **Integrated GPUs** (dynamic clock, die thermals, cooler assignment).
@@ -64,7 +64,7 @@ Granular toggle controls let you customize every maintenance pass:
 
 ## 🧠 Architecture & Decision-Gate Logic
 
-NEXUX-7 uses a **node-and-gate architecture** to minimize disk wear, network overhead, and execution time:
+NEXUS-7 uses a **node-and-gate architecture** to minimize disk wear, network overhead, and execution time:
 
 ```mermaid
 flowchart TD
