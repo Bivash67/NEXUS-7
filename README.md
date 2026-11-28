@@ -28,14 +28,14 @@ Before executing repairs, network downloads, or disk operations, NEXUX-7 runs pa
 
 ### 1. Real-Time Multi-Sensor Hardware Telemetry (`System Monitor`)
 Powered by **LibreHardwareMonitor**, NEXUX-7 provides live polling and historical graphing across core system components:
-* **Processor (CPU):** Real-time utilization percentage, clock frequency (GHz), package temperature (°C), and live load sparklines.
-* **Memory (RAM):** Active vs. available capacity breakdown, bus frequency (MHz), and DIMM thermal status.
-* **Dual-GPU Telemetry:** Simultaneous monitoring for both **Dedicated GPUs** (VRAM allocation, core clock, die temperature, PWM fan speed) and **Integrated GPUs** (dynamic clock, die thermals, cooler assignment).
-* **Storage, Network & Board Sensors:** Live disk read/write throughput (MB/s), SMART health verification, Ethernet down/up bandwidth graphs, motherboard thermals, system uptime/process counts, and power rail status.
+- **Processor (CPU):** Real-time utilization percentage, clock frequency (GHz), package temperature (°C), and live load sparklines.
+- **Memory (RAM):** Active vs. available capacity breakdown, bus frequency (MHz), and DIMM thermal status.
+- **Dual-GPU Telemetry:** Simultaneous monitoring for both **Dedicated GPUs** (VRAM allocation, core clock, die temperature, PWM fan speed) and **Integrated GPUs** (dynamic clock, die thermals, cooler assignment).
+- **Storage, Network & Board Sensors:** Live disk read/write throughput (MB/s), SMART health verification, Ethernet down/up bandwidth graphs, motherboard thermals, system uptime/process counts, and power rail status.
 
 ### 2. Intelligent Monthly Optimization (`Command Center`)
-* **System Health Scoring:** Calculates an immediate readiness score alongside pending update counters for OS/Security patches, hardware drivers, and desktop packages.
-* **4-Stage Maintenance Pipeline:** Coordinates execution across four distinct phases:
+- **System Health Scoring:** Calculates an immediate readiness score alongside pending update counters for OS/Security patches, hardware drivers, and desktop packages.
+- **4-Stage Maintenance Pipeline:** Coordinates execution across four distinct phases:
   1. `01 // UPDATES` — OS, driver, and package deployment
   2. `02 // INTEGRITY` — Component store and system file verification
   3. `03 // DISK SCAN` — Volume health and file system checks
@@ -43,22 +43,22 @@ Powered by **LibreHardwareMonitor**, NEXUX-7 provides live polling and historica
 
 ### 3. Conditional Updates & System Repair (`Updates & Repair`)
 Granular toggle controls let you customize every maintenance pass:
-* **Windows Security & Cumulative Updates:** Interfaces directly with `Microsoft.Update.Session` COM APIs to fetch and install official patches.
-* **Hardware & Chipset Driver Updates:** Scans for certified graphics, network, audio, and motherboard driver releases.
-* **Desktop & Store App Upgrades:** Automates third-party and Microsoft Store software updates via `winget`.
-* **Conditional System Image & File Repair:** Runs a fast, non-invasive `Dism.exe /ScanHealth` probe first—triggering deep image restoration (`RestoreHealth` / `SFC`) **only** when corruption is detected (with a manual override toggle for forced deep repairs).
-* **Smart Windows Update Storage Cleanup:** Purges superseded update backups only when flagged as safe by Windows.
+- **Windows Security & Cumulative Updates:** Interfaces directly with `Microsoft.Update.Session` COM APIs to fetch and install official patches.
+- **Hardware & Chipset Driver Updates:** Scans for certified graphics, network, audio, and motherboard driver releases.
+- **Desktop & Store App Upgrades:** Automates third-party and Microsoft Store software updates via `winget`.
+- **Conditional System Image & File Repair:** Runs a fast, non-invasive `Dism.exe /ScanHealth` probe first—triggering deep image restoration (`RestoreHealth` / `SFC`) **only** when corruption is detected (with a manual override toggle for forced deep repairs).
+- **Smart Windows Update Storage Cleanup:** Purges superseded update backups only when flagged as safe by Windows.
 
 ### 4. Drive-Aware Storage & Diagnostics (`Storage & Drives`)
-* **Multi-Volume Discovery:** Automatically enumerates fixed volumes (`System.IO.DriveInfo`) with capacity metrics and media classification (SSD vs. HDD).
-* **Selectable Scan Intensities:**
-  * *Online Quick Scan:* Live background health verification with zero downtime.
-  * *Full File System Repair:* Repairs corrupted file indexes (schedules reboot if system volume is locked).
-  * *Deep Physical Surface Scan:* Sector-level inspection for hardware wear and bad blocks.
-* **Media-Aware Optimization:** Automatically sends `TRIM` commands to SSDs while defragmenting file clusters on mechanical HDDs.
+- **Multi-Volume Discovery:** Automatically enumerates fixed volumes (`System.IO.DriveInfo`) with capacity metrics and media classification (SSD vs. HDD).
+- **Selectable Scan Intensities:**
+  - *Online Quick Scan:* Live background health verification with zero downtime.
+  - *Full File System Repair:* Repairs corrupted file indexes (schedules reboot if system volume is locked).
+  - *Deep Physical Surface Scan:* Sector-level inspection for hardware wear and bad blocks.
+- **Media-Aware Optimization:** Automatically sends `TRIM` commands to SSDs while defragmenting file clusters on mechanical HDDs.
 
 ### 5. Persistent Audit Trail (`Telemetry & Logic`)
-* **Full Transparency:** Records every executed CLI command, COM query, timestamp, execution status, and plain-English reasoning into an auto-saved disk log so you always know exactly what changed on your machine.
+- **Full Transparency:** Records every executed CLI command, COM query, timestamp, execution status, and plain-English reasoning into an auto-saved disk log so you always know exactly what changed on your machine.
 
 ---
 
