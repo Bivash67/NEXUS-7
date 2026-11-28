@@ -86,20 +86,19 @@ flowchart TD
 ## 📸 Interface Showcase
 
 | Command Center | System Monitor |
-| --- | --- |
-|  |  |
+| :---: | :---: |
+| ![Command Center](https://raw.githubusercontent.com/Bivash67/NEXUS-7/main/assets/Screenshot%202026-11-28%20165215.png) | ![System Monitor](https://raw.githubusercontent.com/Bivash67/NEXUS-7/main/assets/Screenshot%202026-11-28%20165207.png) |
 | *Health score, update counters, and 4-stage pipeline* | *Live CPU, RAM, iGPU/dGPU, network, and thermal graphs* |
 
 | Updates & System Repair | Storage & Drive Diagnostics |
-| --- | --- |
-|  |  |
+| :---: | :---: |
+| ![Updates & Repair](https://raw.githubusercontent.com/Bivash67/NEXUS-7/main/assets/Screenshot%202026-11-28%20165225.png) | ![Storage & Drives](https://raw.githubusercontent.com/Bivash67/NEXUS-7/main/assets/Screenshot%202026-11-28%20165237.png) |
 | *Modular update toggles and conditional DISM probe* | *Volume selection, scan intensity, and SSD TRIM / HDD Defrag* |
 
 | Telemetry & Total Audit Log | About & Decision Flowchart |
-| --- | --- |
-|  |  |
+| :---: | :---: |
+| ![Telemetry Log](https://raw.githubusercontent.com/Bivash67/NEXUS-7/main/assets/Screenshot%202026-11-28%20165244.png) | ![Decision Flowchart](https://raw.githubusercontent.com/Bivash67/NEXUS-7/main/assets/Screenshot%202026-11-28%20165253.png) |
 | *Persistent command history with execution reasoning* | *Visual node-and-gate architecture diagram* |
-
 ---
 
 ## 🚀 Installation & Usage
