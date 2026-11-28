@@ -1,6 +1,4 @@
-Here is the complete `README.md` with the **Interface Showcase** table (mapped to your uploaded screenshot filenames in `assets/`), **Installation & Usage**, **System Requirements**, and **Safety & Transparency** sections included in full.
 
-```markdown
 <div align="center">
 
   # NEXUX-7
