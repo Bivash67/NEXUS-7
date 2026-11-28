@@ -1,9 +1,12 @@
+Here is the complete `README.md` with the **Interface Showcase** table (mapped to your uploaded screenshot filenames in `assets/`), **Installation & Usage**, **System Requirements**, and **Safety & Transparency** sections included in full.
+
+```markdown
 <div align="center">
 
-  # NEXUS-7
+  # NEXUX-7
   ### Autonomous Windows Telemetry, Hardware Diagnostics & System Maintenance Engine
 
-  [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Bivash67/NEXUS-7)
+  [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Bivash67/NEXUX-7)
   [![Architecture](https://img.shields.io/badge/Architecture-x64%20%7C%20Elevated-blueviolet?style=for-the-badge)](#)
   [![Telemetry](https://img.shields.io/badge/Telemetry-LibreHardwareMonitor-00C853?style=for-the-badge)](#)
   [![Package Manager](https://img.shields.io/badge/Automation-WUA%20%2B%20WinGet-00B0FF?style=for-the-badge)](#)
@@ -18,16 +21,16 @@
 
 ## 📖 Overview
 
-**NEXUS-7** is an all-in-one Windows system maintenance and real-time hardware telemetry suite. Unlike traditional "one-click cleaner" tools that blindly run heavy system commands regardless of system state, NEXUS-7 operates as an **autonomous multi-sensor agent**. 
+**NEXUX-7** is an all-in-one Windows system maintenance and real-time hardware telemetry suite. Unlike traditional "one-click cleaner" tools that blindly run heavy system commands regardless of system state, NEXUX-7 operates as an **autonomous multi-sensor agent**. 
 
-Before executing repairs, network downloads, or disk operations, NEXUS-7 runs parallel discovery probes across the Windows Update Agent (WUA) COM catalog, WinGet repositories, storage controllers, and hardware sensors—bypassing unnecessary workloads and logging every command and decision to a persistent audit trail.
+Before executing repairs, network downloads, or disk operations, NEXUX-7 runs parallel discovery probes across the Windows Update Agent (WUA) COM catalog, WinGet repositories, storage controllers, and hardware sensors—bypassing unnecessary workloads and logging every command and decision to a persistent audit trail.
 
 ---
 
 ## ✨ Key Features
 
 ### 1. Real-Time Multi-Sensor Hardware Telemetry (`System Monitor`)
-Powered by **LibreHardwareMonitor**, NEXUS-7 provides live polling and historical graphing across core system components:
+Powered by **LibreHardwareMonitor**, NEXUX-7 provides live polling and historical graphing across core system components:
 - **Processor (CPU):** Real-time utilization percentage, clock frequency (GHz), package temperature (°C), and live load sparklines.
 - **Memory (RAM):** Active vs. available capacity breakdown, bus frequency (MHz), and DIMM thermal status.
 - **Dual-GPU Telemetry:** Simultaneous monitoring for both **Dedicated GPUs** (VRAM allocation, core clock, die temperature, PWM fan speed) and **Integrated GPUs** (dynamic clock, die thermals, cooler assignment).
@@ -64,7 +67,7 @@ Granular toggle controls let you customize every maintenance pass:
 
 ## 🧠 Architecture & Decision-Gate Logic
 
-NEXUS-7 uses a **node-and-gate architecture** to minimize disk wear, network overhead, and execution time:
+NEXUX-7 uses a **node-and-gate architecture** to minimize disk wear, network overhead, and execution time:
 
 ```mermaid
 flowchart TD
@@ -77,3 +80,67 @@ flowchart TD
     F --> G{Corruption Detected?}
     G -- YES --> H[DEEP SYSTEM RESTORATION<br/>DISM RestoreHealth + SFC /scannow]
     G -- NO --> I[BYPASS REPAIR<br/>System image healthy; time saved]
+
+```
+
+---
+
+## 📸 Interface Showcase
+
+| Command Center | System Monitor |
+| --- | --- |
+|  |  |
+| *Health score, update counters, and 4-stage pipeline* | *Live CPU, RAM, iGPU/dGPU, network, and thermal graphs* |
+
+| Updates & System Repair | Storage & Drive Diagnostics |
+| --- | --- |
+|  |  |
+| *Modular update toggles and conditional DISM probe* | *Volume selection, scan intensity, and SSD TRIM / HDD Defrag* |
+
+| Telemetry & Total Audit Log | About & Decision Flowchart |
+| --- | --- |
+|  |  |
+| *Persistent command history with execution reasoning* | *Visual node-and-gate architecture diagram* |
+
+---
+
+## 🚀 Installation & Usage
+
+### Option 1: Standalone Executable (Recommended)
+
+1. Navigate to the repository files (or [Releases](https://www.google.com/search?q=https://github.com/Bivash67/NEXUX-7/releases)) and download **`NEXUX-7.exe`** along with the required **`LibreHardwareMonitor`** dependency package.
+2. Extract the archive so that the hardware sensor libraries reside in the same directory as `NEXUX-7.exe`.
+3. Right-click **`NEXUX-7.exe`** and select **Run as administrator** *(Administrator privileges are required for Windows Update COM sessions, DISM/SFC probes, and disk diagnostics)*.
+4. Wait for the initial discovery probes to complete (`Core Engine Online`), review your active toggles, and click **Launch Maintenance**.
+
+### Option 2: Building from Source
+
+1. Clone the repository:
+```bash
+git clone [https://github.com/Bivash67/NEXUX-7.git](https://github.com/Bivash67/NEXUX-7.git)
+cd NEXUX-7
+
+```
+
+
+2. Open the solution inside the `Source Code` directory using **Visual Studio 2022+** (or the .NET SDK CLI).
+3. Ensure `LibreHardwareMonitorLib` references are restored.
+4. Build in **Release (x64)** configuration with the application manifest configured for `requireAdministrator`.
+
+---
+
+## ⚙️ System Requirements
+
+* **OS:** Windows 10 (Version 1903+) or Windows 11 (x64)
+* **Privileges:** Local Administrator rights (required for WUA, WinGet, DISM, and Drive Diagnostics)
+* **Dependencies:** `LibreHardwareMonitorLib` (included in repository) & Windows Package Manager (`winget`)
+
+---
+
+## 🛡️ Safety & Transparency
+
+* **No Blind Deletions:** NEXUX-7 never deletes personal user files, browser profiles, or registry keys.
+* **Read-Only Discovery:** Initial scans strictly query system state without modifying OS files until you explicitly click **Launch Maintenance**.
+* **Full Command Visibility:** Every underlying command (`winget`, `Microsoft.Update.Session`, `Dism.exe`, `DriveInfo`) is exposed directly in the UI and saved in the audit log.
+
+---
